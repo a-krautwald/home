@@ -135,3 +135,27 @@
   margin-inline: auto;
   border-radius: 0.125rem;
 }
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  margin-block: 1rem 3rem;
+  padding: 1rem;
+}
+.project-image {
+  display: block;
+  border-bottom: 0;
+}
+.project-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.125rem;
+}
+@media (max-width: 800px) {
+  .project {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
